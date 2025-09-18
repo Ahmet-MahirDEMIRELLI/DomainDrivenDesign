@@ -1,0 +1,17 @@
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.deps.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.runtimeconfig.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Domain.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Domain.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.AssemblyInfo.cs
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDr.7A468C05.Up2Date
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\refint\DomainDrivenDesign.Infrastructure.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.genruntimeconfig.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\ref\DomainDrivenDesign.Infrastructure.dll

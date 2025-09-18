@@ -1,0 +1,15 @@
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\bin\Debug\net9.0\DomainDrivenDesign.Application.deps.json
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\bin\Debug\net9.0\DomainDrivenDesign.Application.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\bin\Debug\net9.0\DomainDrivenDesign.Application.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\bin\Debug\net9.0\DomainDrivenDesign.Domain.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\bin\Debug\net9.0\DomainDrivenDesign.Domain.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.csproj.AssemblyReference.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.AssemblyInfoInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.AssemblyInfo.cs
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.csproj.CoreCompileInputs.cache
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDr.FF26C4C8.Up2Date
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\refint\DomainDrivenDesign.Application.dll
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\DomainDrivenDesign.Application.pdb
+C:\Users\AhmetMahirDemirelli\Desktop\Ders\Courses\Udemy\DDD\DomainDrivenDesign\DomainDrivenDesign.Application\obj\Debug\net9.0\ref\DomainDrivenDesign.Application.dll
